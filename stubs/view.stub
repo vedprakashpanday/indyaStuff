@@ -1,0 +1,13 @@
+@extends('common.masterlayout')
+
+@push('link')
+
+@endpush
+
+@section('main')
+
+@endsection
+
+@push('script')
+
+@endpush
